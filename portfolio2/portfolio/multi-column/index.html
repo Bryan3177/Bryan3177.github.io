@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bryan Vilchez Garcia 81576| Portfolio Project | Multi-column layout gallery</title>
+    <meta name="description" content="A gallery of responsive multi-column layouts">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&family=Playfair+Display:wght@400;700&family=Saira+Condensed:wght@700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="custom.css">
+</head>
+
+<body>
+
+<main>
+
+    <!-- Section 1: Bubblegum split layout -->
+
+    <section class="section-selector-1">
+
+        <div class="split grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+
+            <div>
+                <p class="uppercase text-lg md:text-xl mb-4">
+                    Our mission
+                </p>
+
+                <h2 class="text-5xl md:text-7xl font-bold leading-none mb-6">
+                    We help our clients reinvent their brands, products, and culture
+                </h2>
+
+                <p class="text-xl md:text-2xl mb-8">
+                    We help our clients reinvent their brands, products, and culture for a fast-changing and diverse world.
+                </p>
+
+                <a class="btn" href="#section-2">
+                    Read case studies
+                </a>
+            </div>
+
+            <img
+                class="w-full rounded-xl"
+                src="assets/img/800x480-credit-card.jpg"
+                alt="Credit card on a colourful background"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 2: Three-column product gallery -->
+
+    <section class="section-selector-2">
+
+        <div class="text-center max-w-3xl mx-auto mb-12">
+
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                Fragrant Creations
+            </h2>
+
+            <p class="text-lg">
+                Scented candles to make you feel more relaxed, happier, and equipped to live your best life.
+                Check out our
+                <a class="underline" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Etsy store
+                </a>.
+            </p>
+
+        </div>
+
+        <div id="section-2" class="three-cols grid md:grid-cols-3 gap-8">
+
+            <article class="product">
+
+                <img
+                    src="assets/img/candle-1.jpg"
+                    alt="Gin and Tonic scented candle"
+                >
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Gin and Tonic Candle
+                </h3>
+
+                <p class="text-lg mb-4">
+                    €14.91
+                </p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+
+            <article class="product">
+
+                <img
+                    src="assets/img/candle-2.jpg"
+                    alt="Apple Strudel scented candle"
+                >
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Apple Strudel Candle
+                </h3>
+
+                <p class="text-lg mb-4">
+                    €14.91
+                </p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+
+            <article class="product">
+
+                <img
+                    src="assets/img/candle-3.jpg"
+                    alt="Lavender scented candle"
+                >
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Lavendar Candle
+                </h3>
+
+                <p class="text-lg mb-4">
+                    €29.89
+                </p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 3: Dark three-column feature layout -->
+
+    <section class="section-selector-3">
+
+        <div class="max-w-3xl mb-12">
+
+            <p class="uppercase tracking-widest text-sm mb-4">
+                Design resources
+            </p>
+
+            <h2 class="text-4xl md:text-6xl font-bold mb-5">
+                Refactoring UI
+            </h2>
+
+            <p class="text-lg text-slate-200">
+                Learn how to design beautiful user interfaces using specific tactics explained from a developer’s point-of-view.
+            </p>
+
+        </div>
+
+        <div class="three-cols grid md:grid-cols-3 gap-10">
+
+            <article>
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    ▦
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Color Palettes
+                </h3>
+
+                <p class="text-slate-200">
+                    Included are over a dozen color palettes, along with sample UIs showing them in use.
+                </p>
+
+            </article>
+
+
+            <article>
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    ▤
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Component Gallery
+                </h3>
+
+                <p class="text-slate-200">
+                    A huge resource of 20+ component/layout categories, and 200+ individual component styles.
+                </p>
+
+            </article>
+
+
+            <article>
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    ▷
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Video tutorials
+                </h3>
+
+                <p class="text-slate-200">
+                    Three in-depth video tutorials that walk through common UI design scenarios.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 4: Four-column business metrics -->
+
+    <section class="section-selector-4">
+
+        <div class="max-w-3xl mb-10">
+
+            <h2 class="font-bold leading-tight mb-4">
+                Get features to power your business
+            </h2>
+
+            <p class="text-xl">
+                How companies succeed with our product
+            </p>
+
+        </div>
+
+        <div class="four-cols grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <article>
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    140%
+                </p>
+
+                <p>
+                    Average annual growth rate of our customers.
+                </p>
+            </article>
+
+
+            <article>
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    $20bn
+                </p>
+
+                <p>
+                    Revenue generated by our community partners.
+                </p>
+            </article>
+
+
+            <article>
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    5.6m
+                </p>
+
+                <p>
+                    Active users since launch of our platform.
+                </p>
+            </article>
+
+
+            <article>
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    439k
+                </p>
+
+                <p>
+                    Average number of transactions per month.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 5: Three-column Lunevedy gallery -->
+
+    <section class="section-selector-5" aria-label="Three-column gallery">
+
+        <div class="gallery-cards grid md:grid-cols-3 gap-8">
+
+            <!-- Cafe Bakery -->
+
+            <article class="gallery-card cafe">
+
+                <img
+                    src="assets/img/460x300-trans-couple-coffee.png"
+                    alt="Two friends enjoying coffee at a cafe"
+                >
+
+                <h3>
+                    Lunevedy Cafe Bakery
+                </h3>
+
+                <p>
+                    Our friendly baristas are waiting to pour your favourite beverage.
+                    We use only hand roasted coffee and expertly selected tea leaves.
+                </p>
+
+            </article>
+
+
+            <!-- Fashion Store -->
+
+            <article class="gallery-card fashion">
+
+                <img
+                    src="assets/img/460x300-trans-woman-smiling.png"
+                    alt="Woman modelling fashion clothing"
+                >
+
+                <h3>
+                    Lunevedy Fashion Store
+                </h3>
+
+                <p>
+                    Level up your look with our ever-changing selection of on-trend brands.
+                    We ship to almost everywhere quickly and reliably.
+                </p>
+
+            </article>
+
+
+            <!-- JavaScript Course -->
+
+            <article class="gallery-card javascript">
+
+                <img
+                    src="assets/img/460x300-trans-man-laptop.png"
+                    alt="Web developer working on a laptop"
+                >
+
+                <h3>
+                    Learn JavaScript today
+                </h3>
+
+                <p>
+                    Supercharge your web design career with the
+                    <em>Lunevedy: JavaScript for Beginners</em>
+                    training course. All important topics covered.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>

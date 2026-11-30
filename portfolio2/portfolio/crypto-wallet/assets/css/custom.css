@@ -1,0 +1,13 @@
+/* Crypto Wallet - styles required by the Dorset project */
+body { font-family: 'Outfit', sans-serif; }
+header h1 { font-size: var(--font-size-xxxl); }
+header h2 { font-size: var(--font-size-xxl); }
+header.hero-bg { position: relative; overflow: hidden; }
+.section-selector-1 > p:first-child { text-transform: uppercase; }
+.section-selector-1 h2, .section-selector-2 h2, .section-selector-3 h2, .section-selector-4 h2 { font-weight: 400; }
+.section-selector-2 { background-color: var(--trend-800); }
+.section-selector-3 { background-color: var(--trend-700); }
+.section-selector-4 { background-color: var(--trend-700); }
+.crypto-icon { color: var(--blue-300); font-size: 2.5rem; margin-bottom: 1rem; }
+.video-placeholder { border: 1px solid rgba(255,255,255,.25); padding: 2rem; text-align: center; min-height: 220px; display: grid; align-content: center; }
+@media (max-width: 767px) { .crypto-icon { margin-top: 1.5rem; } }
