@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bryan Vilchez Garcia - Student ID: 81576 -->
+
+    <title>Bryan Vilchez Garcia 81576 | Portfolio Project | Snazzy Fashions</title>
+    <meta name="description" content="Portfolio of Bryan Vilchez Garcia, showcasing web development projects and front-end design work.">
+
+    <link rel="preload" href="assets/videos/hero-still.jpg" as="image">
+    <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Line Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css">
+
+    <style type="text/tailwindcss">
+
+        header h1, header h2,
+        section h2, section h3, section p {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* ===== Hero ===== */
+
+        @layer components {
+            .hero {
+                @apply relative isolate flex w-full items-center overflow-hidden px-8 py-16 md:px-12 md:py-20;
+            }
+
+            .hero-content {
+                @apply relative z-30 w-full max-w-5xl;
+            }
+
+            .hero-centre {
+                text-align: center;
+            }
+
+            .hero-centre .hero-content {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-min-height {
+                @apply min-h-[480px] md:min-h-[85vh];
+            }
+
+            .hero h1 {
+                @apply font-sans text-5xl font-normal leading-[1.1] tracking-tight text-shadow-lg/30 md:text-7xl lg:text-8xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            .hero h2 {
+                @apply mt-8 font-sans text-2xl font-normal leading-snug text-shadow-lg/30 md:text-3xl lg:text-4xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            .hero-poster {
+                @apply absolute inset-0 z-0 bg-cover bg-center bg-no-repeat;
+                background-image: url("assets/videos/hero-still.jpg");
+            }
+
+            .hero-video {
+                @apply pointer-events-none absolute inset-0 z-10 h-full w-full object-cover object-center motion-reduce:hidden;
+            }
+
+            .hero-overlay {
+                @apply pointer-events-none absolute inset-0 z-20;
+            }
+        }
+
+        /* ===== One-column section ===== */
+
+        @layer components {
+            .one-col {
+                @apply w-full px-8 pt-12 pb-12 lg:px-12 xl:pt-16 xl:pb-16;
+            }
+
+            .one-col-content {
+                @apply mx-auto w-full text-lg md:max-w-[64ch] lg:max-w-[80ch] xl:max-w-[102ch];
+            }
+
+            .one-col-centre {
+                @apply text-center;
+            }
+
+            .one-col h2 {
+                @apply font-light tracking-tight text-4xl md:text-5xl xl:text-6xl leading-12 md:leading-tight;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            .one-col h2.one-col-large {
+                @apply text-5xl md:text-6xl xl:text-7xl leading-13 md:leading-16 xl:leading-20;
+            }
+
+            .one-col p {
+                @apply mt-5 leading-relaxed text-lg md:text-xl xl:text-2xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            .one-col p.one-col-large {
+                @apply leading-normal text-xl md:text-2xl xl:text-3xl;
+            }
+
+            .one-col p.one-col-x-large {
+                @apply leading-snug text-2xl md:text-3xl xl:text-4xl;
+            }
+
+            .one-col h2 + p {
+                @apply mt-3;
+            }
+
+            .one-col-image {
+                @apply mt-6 block h-auto w-full;
+            }
+
+            .one-col-image + p {
+                @apply mt-6;
+            }
+
+            .one-col-content > :first-child {
+                @apply mt-0;
+            }
+
+            .one-col-buttons {
+                @apply mt-8 flex flex-wrap gap-4 md:gap-x-6;
+            }
+
+            .one-col-button {
+                @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200;
+            }
+
+            .one-col-button-icon {
+                @apply size-5 shrink-0 transition-transform duration-200;
+            }
+
+            .one-col-button:hover .one-col-icon-nudge-right {
+                @apply motion-safe:translate-x-0.75;
+            }
+        }
+
+        /* ===== Four-column section ===== */
+
+        @layer components {
+            .four-col {
+                @apply w-full px-8 pt-16 pb-16 lg:px-12 xl:pt-20 xl:pb-20;
+            }
+
+            .four-col-intro {
+                @apply mx-auto mb-16 w-full text-center md:max-w-[64ch] lg:max-w-[80ch] xl:max-w-[102ch];
+            }
+
+            .four-col-intro h2 {
+                @apply font-bold text-4xl md:text-5xl xl:text-6xl tracking-tight;
+            }
+
+            .four-col-intro p {
+                @apply mt-4 text-xl md:text-2xl xl:text-3xl leading-normal;
+            }
+
+            .four-col-grid {
+                @apply mx-auto grid w-full max-w-[1356px] grid-cols-1 gap-12 md:grid-cols-2 md:gap-x-8 md:gap-y-14 xl:grid-cols-4 xl:gap-x-12;
+            }
+
+            .four-col-card {
+                @apply flex flex-col items-center text-center;
+            }
+
+            .four-col-icon {
+                @apply mb-5 block shrink-0 text-6xl md:text-7xl xl:text-8xl text-white;
+            }
+
+            .four-col-card h3 {
+                @apply mt-3 text-2xl md:text-3xl font-bold leading-snug text-white;
+            }
+
+            .four-col-card p {
+                @apply mt-3 text-lg md:text-xl leading-relaxed text-white;
+                overflow-wrap: anywhere;
+            }
+
+            .four-col-card-body {
+                @apply flex flex-1 flex-col;
+            }
+        }
+
+        /* ===== Fashion navigation ===== */
+
+        .fashion-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px 24px;
+            margin-top: 24px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        .fashion-links a:link,
+        .fashion-links a:visited {
+            color: white;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .fashion-links a:hover,
+        .fashion-links a:focus {
+            color: #bbf7d0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section[id] {
+            scroll-margin-top: 20px;
+        }
+
+        /* ===== Compact section spacing ===== */
+
+        .one-col {
+            padding-top: 20px !important;
+            padding-bottom: 20px !important;
+        }
+
+        .one-col h2 + p {
+            margin-top: 8px !important;
+        }
+
+        .one-col-image {
+            margin-top: 14px !important;
+        }
+
+        .one-col-image + p {
+            margin-top: 14px !important;
+        }
+
+        .one-col-buttons {
+            margin-top: 14px !important;
+        }
+
+        .four-col {
+            padding-top: 36px !important;
+            padding-bottom: 36px !important;
+        }
+
+        .four-col-intro {
+            margin-bottom: 28px !important;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero -->
+    <header class="hero hero-centre hero-min-height">
+        <div class="hero-poster" aria-hidden="true"></div>
+
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/videos/hero-still.jpg" aria-hidden="true">
+            <source src="assets/videos/hero-video.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay bg-black opacity-40" aria-hidden="true"></div>
+
+        <div class="hero-content">
+            <h1 class="font-bold text-white tracking-[-0.050em]">SUPER SNAZZY</h1>
+            <h2 class="text-white tracking-[-0.025em]">Fashions you will love at prices you can afford.</h2>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Deckhead and navigation -->
+        <section class="one-col one-col-centre bg-green-800">
+            <div class="one-col-content">
+
+                <h2 class="text-white font-bold one-col-large">Only the best for you</h2>
+
+                <p class="text-white one-col-x-large">
+                    Welcome to Europe's number one fashion retailer. No one rivals our collection of hats, scarves, t-shirts, and footwear. And we place customer satisfaction at the heart of all we do.
+                </p>
+
+                <nav class="fashion-links" aria-label="Fashion section navigation">
+                    <a href="#hats">Hats</a>
+                    <a href="#scarves">Scarves</a>
+                    <a href="#tshirts">T-shirts</a>
+                    <a href="#footwear">Footwear</a>
+                    <a href="#happy-customers">Happy Customers</a>
+                </nav>
+
+            </div>
+        </section>
+
+        <!-- Hats -->
+        <section id="hats" class="one-col bg-green-800">
+            <div class="one-col-content">
+                <h2 class="text-white font-bold">Hats</h2>
+
+                <p class="text-white">
+                    Shop our massive collection of fashion headwear, hats and caps. We are here to help you accessorise for every occasion. Add your logo or design to create your custom headwear.
+                </p>
+
+                <img class="one-col-image" src="assets/img/hat.jpg" alt="Fashion hats and caps" loading="lazy" decoding="async">
+
+                <p class="text-white">
+                    Embroidered caps are a popular choice for uniforms, workwear or fashion and are an excellent way to develop a distinctive look for your brand. Personalised caps and hats are also a great way to enhance your visibility at an event.
+                </p>
+
+                <div class="one-col-buttons">
+                    <a href="#" class="one-col-button rounded-full bg-green-950 text-white hover:bg-green-700">
+                        Shop the collection
+                        <svg class="one-col-button-icon one-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scarves -->
+        <section id="scarves" class="one-col bg-green-800">
+            <div class="one-col-content">
+                <h2 class="text-white font-bold">Scarves</h2>
+
+                <p class="text-white">
+                    Discover our beautiful range of scarves for all occasions in a wide variety of designs. Our carefully curated selection includes merino wool, cashmere blend, linen, and silk scarves.
+                </p>
+
+                <img class="one-col-image" src="assets/img/scarves.jpg" alt="Collection of fashion scarves" loading="lazy" decoding="async">
+
+                <p class="text-white">
+                    Whether you are looking for a printed scarf, a silk scarf or a knitted wrap for keeping warm on those cold winter nights, you will be sure to find something you love in our collection.
+                </p>
+
+                <div class="one-col-buttons">
+                    <a href="#" class="one-col-button rounded-full bg-green-950 text-white hover:bg-green-700">
+                        Shop the collection
+                        <svg class="one-col-button-icon one-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- T-shirts -->
+        <section id="tshirts" class="one-col bg-green-800">
+            <div class="one-col-content">
+                <h2 class="text-white font-bold">T-shirts</h2>
+
+                <p class="text-white">
+                    Be unique. Check out our vast collection of t-shirts ethically sourced from independent artists from around the globe. We offer the highest t-shirts on the Internet.
+                </p>
+
+                <img class="one-col-image" src="assets/img/tee-shirts.jpg" alt="Collection of fashion t-shirts" loading="lazy" decoding="async">
+
+                <p class="text-white">
+                    Our order fulfilment team is obsessed with customer service. We have thousands of original designs across dozens of different product types – you are guaranteed to find something you love!
+                </p>
+
+                <div class="one-col-buttons">
+                    <a href="#" class="one-col-button rounded-full bg-green-950 text-white hover:bg-green-700">
+                        Shop the collection
+                        <svg class="one-col-button-icon one-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footwear -->
+        <section id="footwear" class="one-col bg-green-800">
+            <div class="one-col-content">
+                <h2 class="text-white font-bold">Footwear</h2>
+
+                <p class="text-white">
+                    Shop our fabulous selection of women’s footwear right here. Our range includes all the latest trends and brands in shoes, boots, heels, wedges, trainers, sandals, and more. We have them all. Refresh your shoe closet with a pair from our online shoe store.
+                </p>
+
+                <img class="one-col-image" src="assets/img/footwear.jpg" alt="Collection of women's footwear" loading="lazy" decoding="async">
+
+                <p class="text-white">
+                    Whether you are after a pair of sleek sneakers, designer booties, or comfy sandals, our extensive collection of top brands will have you strutting with confidence!
+                </p>
+
+                <div class="one-col-buttons">
+                    <a href="#" class="one-col-button rounded-full bg-green-950 text-white hover:bg-green-700">
+                        Shop the collection
+                        <svg class="one-col-button-icon one-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Happy Customers -->
+        <section id="happy-customers" class="four-col bg-green-800">
+
+            <div class="four-col-intro">
+                <h2 class="text-white">Happy Customers</h2>
+                <p class="text-white">Over half of Super Snazzy customers are repeat purchasers.</p>
+            </div>
+
+            <div class="four-col-grid">
+
+                <article class="four-col-card">
+                    <i class="four-col-icon las la-truck" aria-hidden="true"></i>
+                    <div class="four-col-card-body">
+                        <h3>Fast Delivery</h3>
+                        <p>We ship all over Europe using only the best and fastest delivery services.</p>
+                    </div>
+                </article>
+
+                <article class="four-col-card">
+                    <i class="four-col-icon las la-euro-sign" aria-hidden="true"></i>
+                    <div class="four-col-card-body">
+                        <h3>Lowest Prices</h3>
+                        <p>We shine on product quality and we will not be beaten on product prices.</p>
+                    </div>
+                </article>
+
+                <article class="four-col-card">
+                    <i class="four-col-icon las la-arrows-alt-h" aria-hidden="true"></i>
+                    <div class="four-col-card-body">
+                        <h3>Easy Returns</h3>
+                        <p>Our no-quibble return and refund policy is there whenever you need it.</p>
+                    </div>
+                </article>
+
+                <article class="four-col-card">
+                    <i class="four-col-icon las la-comments" aria-hidden="true"></i>
+                    <div class="four-col-card-body">
+                        <h3>We Listen</h3>
+                        <p>Our staff are always ready to listen to your feedback - online and over the phone.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
