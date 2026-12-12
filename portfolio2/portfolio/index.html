@@ -9,6 +9,9 @@
     <title>Bryan Vilchez Garcia | Portfolio</title>
     <meta name="description" content="Portfolio of Bryan Vilchez Garcia, showcasing front-end development, web design and digital projects.">
 
+    <!-- Cookie Consent CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
+
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.min.css" />
     <link rel="stylesheet" href="../assets/css/custom.css" />
@@ -200,6 +203,33 @@
     </footer>
 
     <script src="https://lunevedy.com/assets/js/lunevedy.js"></script>
+
+    <!-- Cookie Consent JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js"></script>
+    <script>
+        window.addEventListener("load", function() {
+            window.cookieconsent.initialise({
+                palette: {
+                    popup: {
+                        background: "#000000",
+                        text: "#ffffff"
+                    },
+                    button: {
+                        background: "#f1d600",
+                        text: "#000000"
+                    }
+                },
+                theme: "classic",
+                position: "bottom",
+                content: {
+                    message: "This website uses cookies to ensure you get the best experience on our website.",
+                    dismiss: "Got it!",
+                    link: "Learn more",
+                    href: "https://bryan3177.github.io/portfolio2/privacy.html"
+                }
+            });
+        });
+    </script>
 
 </body>
 </html>
