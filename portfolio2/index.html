@@ -446,6 +446,9 @@
     </script>
     <!-- End Inspectlet Tracking Code -->
 
+    <!-- Cookie Consent CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css">
+
 </head>
 
 <body>
@@ -634,6 +637,24 @@
         <p class="text-slate-300">Copyright © 2026 Bryan Vilchez Garcia. All rights reserved.</p>
     </div>
 </footer>
+
+<!-- Cookie Consent JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js"></script>
+<script>
+window.cookieconsent.initialise({
+    palette: {
+        popup: { background: "#000000" },
+        button: { background: "#f1d600", text: "#000000" }
+    },
+    position: "bottom",
+    content: {
+        message: "This website uses cookies to ensure you get the best experience on our website.",
+        dismiss: "Got it!",
+        link: "Learn more",
+        href: "privacy.html"
+    }
+});
+</script>
 
 </body>
 </html>
