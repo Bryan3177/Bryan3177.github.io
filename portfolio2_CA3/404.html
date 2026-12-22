@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <Bryan Vilchez 81576| Portfolio | 404 Error Page>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>404 | Page Not Found - Vilchez</title>
+    <meta name="description" content="404 error. The page you are looking for could not be found.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Tailwind CSS -->
+    <script type="text/javascript" src="https://www.munnelly.com/vlM15ovYtKWLAX2nAeeWX_kNnQbZPIW2PFnZGIFz3OfU-ICYzL6ZARw9Pmu8j5cogo_rIKYZ0F2RegktY1q8KHH--y6jCKDE0pos-IcUczMo7PK21SVkwzqVdAtcVsLAh5N_IDRC6g-uov7SwxBp9-LqJ0mB6C9NTllmhQqgIDJrg9mFh1zkIVAmZm0APCrr7HCUxJg5Qjqa9CyidY7UobG823gTUHZDTzIsgY9quETLhQD3f0pXqmtOEeFynjVhmo_RP9NRj70WGR7qbjNdGMh61_4Hvr8QH3lSK_NN0LngCHk32s-56H4HFeJlGjgIJ2I48sXWKdTirciupS8fDHuypCnAzcRCTCgQ0kELd6hxGH7-y90kOJm_05iGZufx2wIyUaWeC2PqhlIhYbE-hAI6bEOqUEB5DJr92U7-2IARItMWNXo3WFtfLy_aYYtbGVfEysOtzJaR7WGxp5Bwm2FH_ngSwJF0BhNLx_bFAnwD1JBJ-A0ttbGAghumGM1igRTNUrk07LJVPZPl34nEyMxlsnl1GxxD0g"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+        /* ===== Navbar ===== */
+
+        @layer components {
+
+            .site-nav {
+                @apply relative z-50 w-full;
+            }
+
+            .site-nav-bar {
+                @apply flex w-full items-center justify-between gap-8 px-8 py-4 md:px-12 xl:px-24;
+            }
+
+            .site-nav-logo {
+                @apply block shrink-0;
+            }
+
+            .site-nav-logo img {
+                @apply block h-10 w-auto;
+            }
+
+            .site-nav-toggle {
+                @apply inline-flex size-11 cursor-pointer items-center justify-center rounded-md lg:hidden;
+            }
+
+            .site-nav-toggle svg {
+                @apply size-7;
+            }
+
+            .site-nav-icon-close,
+            .site-nav-open .site-nav-icon-open {
+                @apply hidden;
+            }
+
+            .site-nav-open .site-nav-icon-close {
+                @apply block;
+            }
+
+            .site-nav-menu {
+                @apply absolute inset-x-0 top-full hidden flex-col px-8 pt-2 pb-6 shadow-lg md:px-12 lg:static lg:flex lg:flex-row lg:items-center lg:gap-8 lg:p-0 lg:shadow-none;
+            }
+
+            .site-nav-open .site-nav-menu {
+                @apply flex;
+            }
+
+            .site-nav-link {
+                @apply block py-3 text-lg font-medium transition-colors lg:py-2;
+            }
+
+            .site-nav-button {
+                @apply mt-3 inline-flex items-center justify-center border-2 border-transparent px-5 py-2 text-base font-semibold transition-colors lg:mt-0;
+            }
+
+        }
+
+        /* ===== Hero ===== */
+
+        @layer components {
+
+            .hero {
+                @apply flex w-full items-center px-8 py-16 md:px-12 md:py-14 xl:px-24;
+            }
+
+            .hero-content {
+                @apply w-full max-w-5xl xl:max-w-6xl;
+            }
+
+            .hero-min-height {
+                @apply min-h-[480px] md:min-h-[85vh];
+            }
+
+            .hero h1 {
+                @apply font-sans font-normal leading-[1.1] tracking-tight text-5xl md:text-6xl lg:text-8xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            .hero h2 {
+                @apply mt-8 font-sans font-normal leading-snug text-2xl lg:text-3xl xl:text-4xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+        }
+
+        /* ===== Footer ===== */
+
+        @layer components {
+
+            .site-footer {
+                @apply w-full;
+            }
+
+            .site-footer-main {
+                @apply px-6 py-12 md:px-12 md:py-16;
+            }
+
+            .site-footer-inner {
+                @apply mx-auto flex w-full max-w-6xl flex-col items-center text-center;
+            }
+
+            .site-footer-name {
+                @apply font-normal leading-tight tracking-tight text-5xl lg:text-6xl;
+                overflow-wrap: anywhere;
+            }
+
+            .site-footer-tagline {
+                @apply mt-3 leading-snug text-2xl md:text-3xl lg:text-4xl;
+                overflow-wrap: anywhere;
+            }
+
+            .site-footer-nav {
+                @apply mt-8;
+            }
+
+            .site-footer-links {
+                @apply flex flex-wrap justify-center gap-x-10 gap-y-3;
+            }
+
+            .site-footer-link {
+                @apply underline decoration-[0.06em] underline-offset-[0.4em] transition-colors text-lg md:text-xl lg:text-2xl;
+            }
+
+            .site-footer-social {
+                @apply mt-12 flex flex-wrap justify-center gap-8 md:gap-10 lg:gap-12;
+            }
+
+            .site-footer-social a {
+                @apply inline-flex transition-colors;
+            }
+
+            .site-footer-icon {
+                @apply size-8;
+            }
+
+            .site-footer-bottom {
+                @apply px-6 py-5 text-center text-base md:px-12;
+            }
+
+            .site-footer-bottom p {
+                @apply mx-auto max-w-6xl;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="site-nav bg-slate-900" aria-label="Main">
+
+        <div class="site-nav-bar">
+
+            <a href="index.html" class="site-nav-logo">
+                <img src="assets/img/logo-white.png" alt="Vilchez Logo">
+            </a>
+
+            <button type="button"
+                class="site-nav-toggle text-slate-300"
+                aria-expanded="false"
+                aria-controls="site-nav-menu"
+                aria-label="Menu">
+
+                <svg class="site-nav-icon-open"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    aria-hidden="true">
+
+                    <path stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+
+                </svg>
+
+                <svg class="site-nav-icon-close"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    aria-hidden="true">
+
+                    <path stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M6 18 18 6M6 6l12 12"/>
+
+                </svg>
+
+            </button>
+
+            <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
+
+                <li>
+                    <a href="index.html"
+                        class="site-nav-link text-slate-300 hover:text-white">
+                        HOME
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portfolio/index.html"
+                        class="site-nav-link text-slate-300 hover:text-white">
+                        PORTFOLIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portfolio/store/index.html"
+                        class="site-nav-link text-slate-300 hover:text-white">
+                        STORE
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact/index.html"
+                        class="site-nav-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-500">
+                        CONTACT
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero -->
+
+    <header class="hero hero-min-height bg-sky-950 bg-[linear-gradient(180deg,var(--color-sky-950),50%,var(--color-slate-900))]">
+
+        <div class="hero-content">
+
+            <h1 class="text-slate-50 tracking-[-0.050em]">
+                404
+            </h1>
+
+            <h2 class="text-slate-300 tracking-[-0.025em]">
+                Page not found. The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
+            </h2>
+
+            <a href="index.html"
+                class="mt-8 inline-block rounded-lg bg-sky-300 px-6 py-3 font-semibold text-slate-900 transition-colors hover:bg-sky-500">
+                Back to Home
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="site-footer-main bg-sky-950">
+
+            <div class="site-footer-inner">
+
+                <p class="site-footer-name text-white font-bold">
+                    Vilchez
+                </p>
+
+                <p class="site-footer-tagline text-slate-300 italic">
+                    Frontend Developer
+                </p>
+
+                <nav class="site-footer-nav" aria-label="Footer">
+
+                    <ul class="site-footer-links">
+
+                        <li>
+                            <a href="index.html"
+                                class="site-footer-link text-sky-300 hover:text-sky-100">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio/index.html"
+                                class="site-footer-link text-sky-300 hover:text-sky-100">
+                                Portfolio
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio/store/index.html"
+                                class="site-footer-link text-sky-300 hover:text-sky-100">
+                                Store
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact/index.html"
+                                class="site-footer-link text-sky-300 hover:text-sky-100">
+                                Contact
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="privacy.html"
+                                class="site-footer-link text-sky-300 hover:text-sky-100">
+                                Legal &amp; Privacy
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+                <ul class="site-footer-social" aria-label="Social media">
+
+                    <li>
+                        <a href="https://www.linkedin.com/"
+                            aria-label="LinkedIn"
+                            class="text-sky-300 hover:text-sky-100">
+
+                            LinkedIn
+
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://github.com/"
+                            aria-label="GitHub"
+                            class="text-sky-300 hover:text-sky-100">
+
+                            GitHub
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="site-footer-bottom bg-slate-900">
+
+            <p class="text-slate-300">
+                Copyright © 2026 Vilchez. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Mobile navigation script -->
+
+    <script>
+
+        const menuButton = document.querySelector('.site-nav-toggle');
+        const navigation = document.querySelector('.site-nav');
+
+        menuButton.addEventListener('click', function () {
+
+            const isOpen = navigation.classList.toggle('site-nav-open');
+
+            menuButton.setAttribute('aria-expanded', isOpen);
+
+        });
+
+    </script>
+
+</body>
+</html>
