@@ -1,0 +1,550 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bryan Vilchez Garcia 81576 -->
+
+    <title>Bryan Vilchez Garcia | Portfolio Project | Multi-column layout gallery</title>
+    <meta name="description" content="A gallery of responsive multi-column layouts">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/favicons/favicon-16x16.png">
+    <link rel="shortcut icon" href="../../assets/img/favicons/favicon.ico">
+    <link rel="manifest" href="../../assets/img/favicons/site.webmanifest">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&family=Playfair+Display:wght@400;700&family=Saira+Condensed:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css">
+
+    <style type="text/tailwindcss">
+
+        :root {
+            --green-200: #bbf7d0;
+            --purple-200: #e9d5ff;
+            --rose-200: #fecdd3;
+            --font-size-xxl: clamp(2.2rem, 5vw, 4rem);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: #111827;
+            font-family: Inter, sans-serif;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        section {
+            padding: clamp(3rem, 7vw, 6.5rem) max(1.25rem, calc((100% - 1160px)/2));
+        }
+
+        .section-selector-1 {
+            background: #f4a8d1;
+            color: #181025;
+        }
+
+        .section-selector-1 h2 {
+            font-family: 'Saira Condensed', sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .section-selector-1 p {
+            font-family: 'Saira Condensed', sans-serif;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+
+        .section-selector-1 .btn {
+            background: #181025;
+            color: white;
+        }
+
+        .section-selector-2 {
+            background: white;
+            color: #171717;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .section-selector-2 .product img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .section-selector-3 {
+            background: linear-gradient(135deg, #0f172a, #1c2c51);
+            color: #f8fafc;
+            font-family: Inter, sans-serif;
+        }
+
+        .section-selector-3 .col-1 h2 {
+            font-size: var(--font-size-xxl);
+            font-weight: 200;
+        }
+
+        .section-selector-3 h2,
+        .section-selector-3 h3 {
+            color: #7dd3fc;
+        }
+
+        .section-selector-3 .col-3 h3 {
+            font-weight: 400;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #fb7185, #9333ea);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .section-selector-4 {
+            background: #73c9b7;
+            color: #111827;
+            font-family: Inter, sans-serif;
+        }
+
+        .section-selector-4 h2 {
+            font-size: var(--font-size-xxl);
+            line-height: 1.3;
+            max-width: 30ch;
+        }
+
+        .section-selector-4 h2 .highlight {
+            color: #374151;
+        }
+
+        .section-selector-5 {
+            background: #f8fafc;
+            color: #111827;
+            font-family: Inter, sans-serif;
+        }
+
+        .section-selector-5 h2 {
+            font-size: var(--font-size-xxl);
+        }
+
+        .section-selector-5 .four-cols h3 {
+            font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+        }
+
+        .section-selector-6 {
+            background: white;
+            color: #111827;
+        }
+
+        .section-selector-6 .cols-background {
+            display: flex !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            gap: 2rem;
+            width: 100%;
+            max-width: 1160px;
+            margin: 0 auto;
+            align-items: stretch;
+        }
+
+        .section-selector-6 .cols-background .col-3 {
+            flex: 1 1 0 !important;
+            width: 33.333%;
+            min-width: 0;
+            padding: 2rem;
+        }
+
+        .section-selector-6 .cols-background .col-3:nth-child(1) {
+            background-color: var(--green-200);
+        }
+
+        .section-selector-6 .cols-background .col-3:nth-child(2) {
+            background-color: var(--purple-200);
+        }
+
+        .section-selector-6 .cols-background .col-3:nth-child(3) {
+            background-color: var(--rose-200);
+        }
+
+        .section-selector-6 .cols-background img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            object-position: center bottom;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: .75rem 1.25rem;
+            border-radius: 999px;
+            background: #111827;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        @media (max-width: 700px) {
+
+            .split,
+            .three-cols,
+            .four-cols {
+                grid-template-columns: 1fr !important;
+            }
+
+            .section-selector-6 .cols-background {
+                flex-direction: column !important;
+                flex-wrap: wrap !important;
+            }
+
+            .section-selector-6 .cols-background .col-3 {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <section class="section-selector-1">
+
+        <div class="split grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+
+            <div>
+                <p class="uppercase text-lg md:text-xl mb-4">
+                    Our mission
+                </p>
+
+                <h2 class="text-5xl md:text-7xl font-bold leading-none mb-6">
+                    We help our clients reinvent their brands, products, and culture
+                </h2>
+
+                <p class="text-xl md:text-2xl mb-8">
+                    We help our clients reinvent their brands, products, and culture for a fast-changing and diverse world.
+                </p>
+
+                <a class="btn" href="#section-2">
+                    Read case studies
+                </a>
+            </div>
+
+            <img
+                class="w-full rounded-xl"
+                src="assets/img/800x480-credit-card.jpg"
+                alt="Credit card on a colourful background"
+            >
+
+        </div>
+
+    </section>
+
+
+    <section class="section-selector-2">
+
+        <div class="text-center max-w-3xl mx-auto mb-12">
+
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                Fragrant Creations
+            </h2>
+
+            <p class="text-lg">
+                Scented candles to make you feel more relaxed, happier, and equipped to live your best life.
+                Check out our
+                <a class="underline" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Etsy store
+                </a>.
+            </p>
+
+        </div>
+
+        <div id="section-2" class="three-cols grid md:grid-cols-3 gap-8">
+
+            <article class="product">
+
+                <img src="assets/img/candle-1.jpg" alt="Gin and Tonic scented candle">
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Gin and Tonic Candle
+                </h3>
+
+                <p class="text-lg mb-4">€14.91</p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+            <article class="product">
+
+                <img src="assets/img/candle-2.jpg" alt="Apple Strudel scented candle">
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Apple Strudel Candle
+                </h3>
+
+                <p class="text-lg mb-4">€14.91</p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+            <article class="product">
+
+                <img src="assets/img/candle-3.jpg" alt="Lavender scented candle">
+
+                <h3 class="text-2xl font-bold mt-5 mb-2">
+                    Lavendar Candle
+                </h3>
+
+                <p class="text-lg mb-4">€29.89</p>
+
+                <a class="btn" href="https://www.etsy.com/" target="_blank" rel="noopener">
+                    Learn more
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="section-selector-3">
+
+        <div class="col-1 max-w-3xl mb-12">
+
+            <p class="uppercase tracking-widest text-sm mb-4">
+                Design resources
+            </p>
+
+            <h2 class="text-4xl md:text-6xl font-bold mb-5">
+                <span class="gradient-text">Refactoring UI</span>
+            </h2>
+
+            <p class="text-lg text-slate-200">
+                Learn how to design beautiful user interfaces using specific tactics explained from a developer’s point-of-view.
+            </p>
+
+        </div>
+
+        <div class="three-cols grid md:grid-cols-3 gap-10">
+
+            <article class="col-3">
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    <i class="las la-swatchbook"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Color Palettes
+                </h3>
+
+                <p class="text-slate-200">
+                    Included are over a dozen color palettes, along with sample UIs showing them in use.
+                </p>
+
+            </article>
+
+            <article class="col-3">
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    <i class="las la-border-all"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Component Gallery
+                </h3>
+
+                <p class="text-slate-200">
+                    A huge resource of 20+ component/layout categories, and 200+ individual component styles.
+                </p>
+
+            </article>
+
+            <article class="col-3">
+
+                <div class="text-4xl mb-5" aria-hidden="true">
+                    <i class="lar la-file-video"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Video tutorials
+                </h3>
+
+                <p class="text-slate-200">
+                    Three in-depth video tutorials that walk through common UI design scenarios.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="section-selector-4">
+
+        <h2 class="font-bold">
+            It’s time for a
+            <span class="highlight">block chain revolution.</span>
+            Developing sustainable and innovative solutions.
+        </h2>
+
+    </section>
+
+
+    <section class="section-selector-5">
+
+        <div class="max-w-3xl mb-10">
+
+            <h2 class="font-bold leading-tight mb-4">
+                Get features to power your business
+            </h2>
+
+            <p class="text-xl">
+                How companies succeed with our product
+            </p>
+
+        </div>
+
+        <div class="four-cols grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <article>
+
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    140%
+                </p>
+
+                <p>
+                    Average annual growth rate of our customers.
+                </p>
+
+            </article>
+
+            <article>
+
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    $20bn
+                </p>
+
+                <p>
+                    Revenue generated by our community partners.
+                </p>
+
+            </article>
+
+            <article>
+
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    5.6m
+                </p>
+
+                <p>
+                    Active users since launch of our platform.
+                </p>
+
+            </article>
+
+            <article>
+
+                <p class="text-4xl md:text-5xl font-bold mb-3">
+                    439k
+                </p>
+
+                <p>
+                    Average number of transactions per month.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="section-selector-6">
+
+        <div class="cols-background">
+
+            <article class="col-3">
+
+                <img
+                    src="assets/img/460x300-trans-couple-coffee.png"
+                    alt="Two friends enjoying coffee at a cafe"
+                >
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Lunevedy Cafe Bakery
+                </h3>
+
+                <p>
+                    Our friendly baristas are waiting to pour your favourite beverage.
+                    We use only hand roasted coffee and expertly selected tea leaves.
+                </p>
+
+            </article>
+
+            <article class="col-3">
+
+                <img
+                    src="assets/img/460x300-trans-woman-smiling.png"
+                    alt="Woman modelling fashion clothing"
+                >
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Lunevedy Fashion Store
+                </h3>
+
+                <p>
+                    Level up your look with our ever-changing selection of on-trend brands.
+                    We ship to almost everywhere quickly and reliably.
+                </p>
+
+            </article>
+
+            <article class="col-3">
+
+                <img
+                    src="assets/img/460x300-trans-man-laptop.png"
+                    alt="Web developer working on a laptop"
+                >
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Learn JavaScript today
+                </h3>
+
+                <p>
+                    Supercharge your web design career with the
+                    <em>Lunevedy: JavaScript for Beginners</em>
+                    training course. All important topics covered.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
